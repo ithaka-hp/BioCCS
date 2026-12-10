@@ -40,7 +40,7 @@ This is compared with the same IRF applied to a single pulse of 900 t CO2 remove
 | Remaining effect of a 900 t pulse removed in 2027, in 2127 | 332 t CO2 |
 | Excess claim of the certificate, integrated 2027-2127 | about 11,300 t CO2 yr |
 
-Sensitivity over k = 0.02-0.05 yr^-1 and p = 2.5-4: mean year of removal 36-67 yr
+Sensitivity over k = 0.02-0.05 yr^-1 and p = 2.5-4: mean year of removal 36-68 yr
 before harvest; retained effect at harvest 43-55% of the stored amount. The full
 grid is printed by the script.
 
